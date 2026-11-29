@@ -4,3 +4,4 @@
 |------|---------|------------|----------------------------|-----------|
 | 11/25/2026 | | Emailed Mr. Meagher (he agreed to chemicals, spectrophotometer, and supervision), finished parts list. | | Order parts & start printing |
 | 11/26/2026 | | Ordered parts for order #1, Amazon & DigiKey, added Poseidon credits to README.md & hardware/README.md. | | Print pumps |
+| 11/28/2026 | 1 | First Amazon shipment arrived (CNC shield, drivers, power supply, syringes, M3 kit, threaded rods, bearings). Took and filed parts photos. | | Cut rods, test power supply, print pump parts |
