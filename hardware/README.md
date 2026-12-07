@@ -7,7 +7,7 @@ Changes from the original Poseidon parts list were made where originals were una
 2. uxcell 5mm to 5mm aluminum coupling used
 3. uxcell 6mm x 200mm rods used
 4. 6mm linear bearings substituted with MELIFE LM6UU linear bearings
-5. M5 x 0.8 threaded rod, 170mm substituted with Arwnnklo 304 stainless M5 x 255mm rod, cut to 170mm
+5. M5 x 0.8 threaded rod, 170mm substituted with Arwnnklo 304 stainless M5 x 255mm rod, cut to fit (Poseidon specifies 170 mm; length confirmed against printed base).
 6. M5 x 0.8 nuts included in threaded rod pack
 7. M3 x 20mm screws included in Fgruh 720-piece stainless M3 kit
 8. M3 x 10mm screws included in Fgruh 720-piece stainless M3 kit
